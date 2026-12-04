@@ -47,7 +47,7 @@ próprio aplicativo. Nele, nada é enviado para a internet e nenhum dado pessoal
 
 Pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode pedir para ver, corrigir ou
 excluir os seus dados. Para pedir a exclusão do seu usuário, ou tirar qualquer dúvida sobre esta
-política, escreva para **[E-MAIL DE SUPORTE]**. O usuário e o e-mail são excluídos do Cognito em até
+política, escreva para suporte.mercotintas@gmail.com. O usuário e o e-mail são excluídos do Cognito em até
 30 dias depois do pedido; os registros do servidor, que não levam o seu usuário, somem sozinhos em 30
 dias.
 
