@@ -1,9 +1,3 @@
-<!--
-Spec 004 (T09; RN-12, RN-13; D4, D15). O texto revisado da política de privacidade. Na T10, o Lucas o
-copia para o repositório público da página, troca [E-MAIL DE SUPORTE] pelo e-mail de suporte e liga o
-GitHub Pages. O e-mail nunca entra neste repositório (P55.2). Este comentário não vai para a página.
--->
-
 # Política de privacidade do Oryon Merco
 
 Última atualização: 4 de dezembro de 2026.
